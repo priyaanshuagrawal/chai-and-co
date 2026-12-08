@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chai & Co. | Your Neighbourhood Café in Durg</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  
+  <!-- FontAwesome for WhatsApp, Call, and Instagram Icons -->
+  <link rel="stylesheet" href="https://cloudflare.com">
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="brand">
+      <h1>Chai & Co.</h1>
+      <span>CHAI. CONVERSATIONS. CONNECTIONS.</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <button class="btn-outline-sm open-reserve">Reserve a Table</button>
+    </nav>
+    <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background-image: url('images/chai-cups.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">— YOUR LITTLE CORNER OF DURG</p>
+      <h2>Every Cup<br>Has a Story.</h2>
+      <p class="subtitle">Good Chai. Great Conversations.<br>Beautiful Moments.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Explore Our Menu ↗</a>
+        <button class="btn-glass open-reserve">Reserve a Table ↗</button>
+      </div>
+      <div class="rating-badge">
+        <i class="fa-solid fa-star"></i> 4.2 on Google &nbsp;•&nbsp; 11 reviews &nbsp;•&nbsp; ₹1–200
+      </div>
+    </div>
+  </section>
+
+  <!-- Location Strip -->
+  <div class="info-strip">
+    <span><i class="fa-solid fa-location-dot"></i> Station Road, beside Sachdev Furniture, Sindhi Colony, Durg</span>
+    <span><i class="fa-regular fa-clock"></i> Open Daily: 9:00 AM – 12:30 AM</span>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <p class="section-tag">WELCOME TO CHAI & CO.</p>
+      <h2 class="serif-title">Not just a café.<br>A feeling of belonging.</h2>
+      <p class="body-text">
+        Some moments need nothing more than a good cup of chai and someone to share it with. That’s the spirit of Chai & Co.
+      </p>
+      <p class="body-text">
+        Tucked into Station Road in Durg, our café is a welcoming spot to take a breather, catch up with friends, and let the conversation flow.
+      </p>
+      
+      <div class="pillars">
+        <div class="pillar-card">
+          <i class="fa-solid fa-mug-hot"></i>
+          <h3>A comforting cup</h3>
+          <p>From a refreshing lemon tea to a hot coffee, there’s a little pause waiting for you.</p>
+        </div>
+        <div class="pillar-card">
+          <i class="fa-solid fa-user-group"></i>
+          <h3>Room for connection</h3>
+          <p>Catch up, check in, or simply enjoy being together. Every conversation has a place here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Section -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <p class="section-tag">SIP. SAVOUR. REPEAT.</p>
+      <h2 class="serif-title">A little taste of Chai & Co.</h2>
+
+      <!-- Category Filter Tabs -->
+      <div class="menu-tabs" id="menuTabs">
+        <button class="tab active" data-category="all">All</button>
+        <button class="tab" data-category="hot-beverages">Hot Beverages</button>
+        <button class="tab" data-category="shakes">Shakes & Frappes</button>
+        <button class="tab" data-category="beverages">Cold Beverages</button>
+        <button class="tab" data-category="sandwiches">Sandwiches & Toasties</button>
+        <button class="tab" data-category="burgers-wraps">Burgers & Wraps</button>
+        <button class="tab" data-category="maggie-pasta">Maggie & Pasta</button>
+        <button class="tab" data-category="fries-nachos">Fries & Nachos</button>
+        <button class="tab" data-category="chinese">Chinese</button>
+      </div>
+
+      <!-- Menu Items Grid -->
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- Storefront Banner (Matches Reference) -->
+  <section class="storefront-banner" style="background-image: url('images/storefront.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="storefront-content">
+      <p class="eyebrow">— MEET YOU AT CHAI & CO.</p>
+      <h2 class="serif-title">A familiar place.<br>A fresh conversation.</h2>
+      <a href="#gallery" class="btn-glass">Take a look around ↗</a>
+    </div>
+  </section>
+
+  <!-- Gallery / Glimpses Section -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <div class="gallery-header">
+        <div>
+          <p class="section-tag">LITTLE GLIMPSES, LOVELY MOMENTS</p>
+          <h2 class="serif-title">Life at Chai & Co.</h2>
+        </div>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="insta-link">
+          <i class="fa-brands fa-instagram"></i> Follow @chai_n_co._india
+        </a>
+      </div>
+      <div class="gallery-grid">
+        <img src="images/chai-cups.jpg" alt="Chai & Co Cups">
+        <img src="images/pizza.jpg" alt="Chai & Co Pizza">
+        <img src="images/counter.jpg" alt="Chai & Co Interior Counter">
+        <img src="images/kulhad-pizza.jpg" alt="Chai & Co Kulhad Snack">
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Callout Banner -->
+  <section class="reserve-banner">
+    <div class="container">
+      <p class="section-tag">A SEAT. A SIP. A LITTLE TIME.</p>
+      <h2 class="serif-title">Your next good conversation starts here.</h2>
+      <p class="body-text">Bring your people. We’ll look forward to seeing you.</p>
+      <button class="btn-dark open-reserve">Reserve a Table ↗</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Chai & Co.</h3>
+        <p>Good chai. Great conversations.<br>A little pause in the heart of Durg.</p>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <p>Station Road, beside Sachdev Furniture,<br>Sindhi Colony, Durg, Chhattisgarh 491001</p>
+        <p class="hours">Hours: 9:00 AM – 12:30 AM (Daily)</p>
+        <p class="hours">Call / WhatsApp: +91 79744 17500</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reservation Modal -->
+  <div class="modal-backdrop" id="reserveModal">
+    <div class="modal-card">
+      <button class="close-modal" id="closeModal">&times;</button>
+      <p class="section-tag">BOOK YOUR SPOT</p>
+      <h3 class="serif-title">Reserve a Table</h3>
+      <form id="reservationForm">
+        <label>Your Name</label>
+        <input type="text" id="guestName" placeholder="e.g. Rahul Sharma" required>
+        
+        <label>Phone Number</label>
+        <input type="tel" id="guestPhone" placeholder="e.g. 9876543210" required>
+        
+        <div class="form-row">
+          <div>
+            <label>Date</label>
+            <input type="date" id="resDate" required>
+          </div>
+          <div>
+            <label>Time</label>
+            <input type="time" id="resTime" required>
+          </div>
+        </div>
+
+        <label>Number of Guests</label>
+        <select id="guestCount">
+          <option value="2 People">2 People</option>
+          <option value="3-4 People">3–4 People</option>
+          <option value="5-6 People">5–6 People</option>
+          <option value="Group (6+)">Group (6+)</option>
+        </select>
+
+        <button type="submit" class="btn-dark full-width">Confirm via WhatsApp ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating Action Buttons (WhatsApp, Call, Instagram) -->
+  <div class="floating-actions">
+    <a href="https://wa.me." target="_blank" rel="noopener" class="float-btn whatsapp" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="tel:+917974417500" class="float-btn call" aria-label="Call Cafe">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <a href="https://instagram.com" target="_blank" rel="noopener" class="float-btn insta" aria-label="Visit Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
